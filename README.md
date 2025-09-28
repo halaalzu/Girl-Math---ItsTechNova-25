@@ -15,7 +15,7 @@ Girl Math is a personal finance management app that helps users track income, ex
   - It learns from interactions to provide more accurate, personalized, and natural responses over time.
 
 💰 Log Free Money 
-  - User inputs instances where they consider money saved or “earned for free”. (i.e. not buying coffee, skipping a meal, saving on transportation)
+  - PIGGY BANK: User inputs instances where they consider money saved or “earned for free”. (i.e. not buying coffee, skipping a meal, saving on transportation)
   - Start by asking income, common spending habits, personal goals
   - Make buttons for each type of average spending habit user has (coffe, breakfast, eating out, luxuries,)
 
