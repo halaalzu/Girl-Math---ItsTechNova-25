@@ -1,4 +1,4 @@
-# itstechnova2025 
+## itstechnova2025 
 
 Skipped coffee? Walked instead of driving? That’s free money! Girl Math makes budgeting fun by logging your small wins and helping you reallocate them to reach your financial goals.
 
