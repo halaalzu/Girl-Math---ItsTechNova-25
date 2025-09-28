@@ -1,5 +1,7 @@
 # itstechnova2025 
 
+Skipped coffee? Walked instead of driving? That’s free money! Girl Math makes budgeting fun by logging your small wins and helping you reallocate them to reach your financial goals.
+
 # About 
 
 Girl Math is a personal finance management app that helps users track income, expenses, and savings goals. It provides insights and visualizations to make budgeting simple, fun, and effective. 
